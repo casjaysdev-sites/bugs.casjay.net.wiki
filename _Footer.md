@@ -1,31 +1,6 @@
 <!-- Begin Footer -->
 <footer>
 <center>
-<!-- Start of Rocket.Chat Livechat Script -->
-<script type="text/javascript">
-(function(w, d, s, u) {
-        w.RocketChat = function(c) { w.RocketChat._.push(c) }; w.RocketChat._ = []; w.RocketChat.url = u;
-            var h = d.getElementsByTagName(s)[0], j = d.createElement(s);
-            j.async = true; j.src = 'https://chat.malaks.us/packages/rocketchat_livechat/assets/rocketchat-livechat.min.js?_=201702160944';
-                h.parentNode.insertBefore(j, h);
-})(window, document, 'script', 'https://chat.malaks.us/livechat');
-</script>
-<!-- End of Rocket.Chat Livechat Script -->
-<!-- Begin Piwik Tracking Code -->
-<script type="text/javascript">
-var pkBaseURL = (("https:" == document.location.protocol) ? "https://piwik.casjay.net/" : "http://piwik.casjay.net/");
-document.write(unescape("%3Cscript src='" + pkBaseURL + "piwik.js' type='text/javascript'%3E%3C/script%3E"));
-</script><script type="text/javascript">
-try {
-var piwikTracker = Piwik.getTracker(pkBaseURL + "piwik.php", 1);
-piwikTracker.trackPageView();
-piwikTracker.enableLinkTracking();
-} catch( err ) {}
-</script><noscript>
-<p><img src="https://piwik.casjay.net/piwik.php?idsite=1" class="c1" alt=""></p>
-</noscript>
-<!-- End Piwik Tracking Code -->
-
 <h6>
 Copyright 1999 - 2018<br>
 <a href="https://casjay.com" target="_blank">Casjays Developments</a> and <a href="https://casjay.info" target="_blank">Jason M. Hempstead-Malak</a><br>
@@ -46,7 +21,6 @@ Casjays Developments privacy policy can be found at<br>
 <br>
 <br>
 </h6>
-
-<!-- End Casjays Developments Footer -->  
 </center>
 </footer>
+<!-- End Casjays Developments Footer -->
