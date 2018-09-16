@@ -1,1 +1,1 @@
-Welcome to the bugs.github.io wiki!
+Welcome to the bugs.one wiki!
