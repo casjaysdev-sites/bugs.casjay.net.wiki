@@ -26,46 +26,6 @@ piwikTracker.enableLinkTracking();
 </noscript>
 <!-- End Piwik Tracking Code -->
 
-<!-- Begin Google Track -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-936146-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'UA-936146-1');
-</script>
-
-<!-- Eng Google Track -->
-<!-- Begin EU compliant -->
-
-<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.0.3/cookieconsent.min.css" />
-<script src="https://cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.0.3/cookieconsent.min.js"></script>
-<script>
-window.addEventListener("load", function(){
-window.cookieconsent.initialise({
-  "palette": {
-    "popup": {
-      "background": "#64386b",
-      "text": "#ffcdfd"
-    },
-    "button": {
-      "background": "transparent",
-      "text": "#f8a8ff",
-      "border": "#f8a8ff"
-    }
-  },
-  "content": {
-    "message": "In accordance with the EU GDPR law this message is being displayed. - ",
-    "dismiss": "I Agree",
-    "link": "CasjaysDev Policy",
-    "href": "https://casjay.com/privacy"
-  }
-})});
-</script>
-
-
-<!-- End EU compliant -->
-<!-- Begin Casjays Developments Footer -->
 <h6>
 Copyright 1999 - 2018<br>
 <a href="https://casjay.com" target="_blank">Casjays Developments</a> and <a href="https://casjay.info" target="_blank">Jason M. Hempstead-Malak</a><br>
@@ -86,46 +46,7 @@ Casjays Developments privacy policy can be found at<br>
 <br>
 <br>
 </h6>
-<!-- End Casjays Developments Footer -->
 
-<!--Begin Statcounter Code -->
-<script type="text/javascript">
-var sc_project=8585230;
-var sc_invisible=0;
-var sc_security="ef07ac24";
-var scJsHost = (("https:" == document.location.protocol) ?
-"https://secure." : "http://www.");
-document.write("<sc"+"ript type='text/javascript' src='" +
-scJsHost+
-"statcounter.com/counter/counter.js'></"+"script>");
-</script>
-<noscript><div class="statcounter"><a title="web stats"
-href="http://statcounter.com/p8585230/summary/?guest=1" target="_blank"><img
-class="statcounter"
-src="//c.statcounter.com/8585230/0/ef07ac24/0/" alt="web
-stats"></a></div></noscript>
-<!-- End Statcounter Code -->
-
-<!-- Begin Global Footer -->
-
-<br>
-------------Begin Ad------------<br>
-<script type="text/javascript">
-  ( function() {
-    if (window.CHITIKA === undefined) { window.CHITIKA = { 'units' : [] }; };
-    var unit = {"calltype":"async[2]","publisher":"casjay","width":320,"height":50,"sid":"Chitika Default"};
-    var placement_id = window.CHITIKA.units.length;
-    window.CHITIKA.units.push(unit);
-    document.write('<div id="chitikaAdBlock-' + placement_id + '"></div>');
-}());
-</script>
-<script type="text/javascript" src="//cdn.chitika.net/getads.js" async></script>
-
-------------end Ad------------<br>
-<br>
-<!-- End Global Footer -->
-<br><br><br><br>
+<!-- End Casjays Developments Footer -->  
 </center>
 </footer>
-<!-- End Footer -->
-
