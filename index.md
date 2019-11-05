@@ -1,1 +1,1 @@
-Welcome to the bugs.one wiki!
+Welcome to the bugs.casjay.net wiki!
